@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "eris",
+  "order": 2,
+  "accent": "#06B6D4",
+  "assetBase": "./characters/eris",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 7
+    },
+    "eyeGaze": {
+      "irisX": 4.5,
+      "irisUpY": 2.2,
+      "irisDownY": 2.4,
+      "pupilX": 5.0,
+      "pupilUpY": 2.5,
+      "pupilDownY": 2.6,
+      "highlightMainX": 4.2,
+      "highlightMainY": 2.1,
+      "highlightSubX": 3.6,
+      "highlightSubY": 1.8
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "厄里斯",
+      "studioTitle": "厄里斯 Studio",
+      "tagline": "ITHAKA 01 · 46 件战术风衣精模",
+      "featureHint": "青蓝波浪长发、白色长风衣下摆与菱形金耳坠随物理联动",
+      "keywords": "厄里斯 换厄里斯 eris ithaka 战术风衣 青蓝长发 星星眼 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "厄里斯",
+      "studioTitle": "厄里斯 Studio",
+      "tagline": "ITHAKA 01 · 46 件戰術風衣精模",
+      "featureHint": "青藍波浪長髮、白色長風衣下擺與菱形金耳墜隨物理聯動",
+      "keywords": "厄里斯 換厄里斯 eris ithaka 戰術風衣 青藍長髮 星星眼 換角色 switch character"
+    },
+    "en": {
+      "name": "Eris",
+      "studioTitle": "Eris Studio",
+      "tagline": "ITHAKA 01 · 46-Part Tactical Coat Rig",
+      "featureHint": "Flowing navy-cyan hair, flaring white trench tails & gold diamond earrings",
+      "keywords": "eris ithaka tactical coat cyan hair earrings starry switch character"
+    },
+    "ja": {
+      "name": "エリス",
+      "studioTitle": "エリス Studio",
+      "tagline": "ITHAKA 01 · 46パーツ タクティカルコート",
+      "featureHint": "青藍ウェーブヘア・ロングコート裾・菱形ゴールドピアスが物理連動",
+      "keywords": "エリス eris ithaka タクティカル コート 青髪 キャラ切替"
+    },
+    "ko": {
+      "name": "에리스",
+      "studioTitle": "에리스 Studio",
+      "tagline": "ITHAKA 01 · 46파츠 택티컬 코트 리그",
+      "featureHint": "네이비-시안 웨이브 헤어·화이트 롱코트·골드 이어링 물리 연동",
+      "keywords": "에리스 eris ithaka 택티컬 코트 시안 헤어 캐릭터 전환"
+    }
+  }
+}
