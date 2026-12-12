@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "soteria",
+  "order": 3,
+  "accent": "#F97316",
+  "assetBase": "./characters/soteria",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 7
+    },
+    "eyeGaze": {
+      "irisX": 4.4,
+      "irisUpY": 2.2,
+      "irisDownY": 2.4,
+      "pupilX": 4.8,
+      "pupilUpY": 2.4,
+      "pupilDownY": 2.6,
+      "highlightMainX": 4.0,
+      "highlightMainY": 2.0,
+      "highlightSubX": 3.5,
+      "highlightSubY": 1.8
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "索特里亚",
+      "studioTitle": "索特里亚 Studio",
+      "tagline": "ITHAKA 02 · 43 件黑橙战术短发精模",
+      "featureHint": "黑橙挑染短发、亮橙内衬长风衣与琥珀金瞳随物理联动",
+      "keywords": "索特里亚 换索特里亚 soteria ithaka 战术风衣 黑橙短发 琥珀眼 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "索特里亞",
+      "studioTitle": "索特里亞 Studio",
+      "tagline": "ITHAKA 02 · 43 件黑橙戰術短髮精模",
+      "featureHint": "黑橙挑染短髮、亮橙內襯長風衣與琥珀金瞳隨物理聯動",
+      "keywords": "索特里亞 換索特里亞 soteria ithaka 戰術風衣 黑橙短髮 琥珀眼 換角色 switch character"
+    },
+    "en": {
+      "name": "Soteria",
+      "studioTitle": "Soteria Studio",
+      "tagline": "ITHAKA 02 · 43-Part Tactical Bob Rig",
+      "featureHint": "Black-and-orange bob, amber eyes & fiery orange-lined tactical coat",
+      "keywords": "soteria ithaka tactical coat orange bob amber eyes starry switch character"
+    },
+    "ja": {
+      "name": "ソテリア",
+      "studioTitle": "ソテリア Studio",
+      "tagline": "ITHAKA 02 · 43パーツ タクティカルボブ",
+      "featureHint": "黒橙ショートボブ・橙裏地ロングコート・琥珀瞳が物理連動",
+      "keywords": "ソテリア soteria ithaka タクティカル ショートボブ 琥珀瞳 キャラ切替"
+    },
+    "ko": {
+      "name": "소테리아",
+      "studioTitle": "소테리아 Studio",
+      "tagline": "ITHAKA 02 · 43파츠 택티컬 단발 리그",
+      "featureHint": "블랙-오렌지 단발·오렌지 안감 롱코트·호박색 눈동자 물리 연동",
+      "keywords": "소테리아 soteria ithaka 택티컬 코트 오렌지 단발 캐릭터 전환"
+    }
+  }
+}

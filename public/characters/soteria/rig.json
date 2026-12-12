@@ -1,0 +1,1003 @@
+{
+  "schema": 2,
+  "modelName": "Soteria · ITHAKA 02 NB3 Live2D",
+  "version": "1.0.0-nb3-rgba-hd",
+  "headPivot": [
+    431.4,
+    195
+  ],
+  "neckPivot": [
+    431.4,
+    218
+  ],
+  "eyeLCenter": [
+    452.4,
+    142.2
+  ],
+  "eyeRCenter": [
+    410.5,
+    141.8
+  ],
+  "mouthCenter": [
+    431.4,
+    176
+  ],
+  "bust": {
+    "left": [
+      462,
+      304
+    ],
+    "right": [
+      400,
+      304
+    ],
+    "radius": [
+      38,
+      42
+    ],
+    "amount": 0.72
+  },
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair (Short Black-Orange Bob)",
+      "nameZh": "黑橙层次后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        431.4,
+        125
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/soteria/parts/back_hair.png",
+      "bounds": {
+        "x": 326,
+        "y": 53,
+        "w": 187,
+        "h": 153
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "skirt_coat_back",
+      "name": "Tactical Coat Orange Lining",
+      "nameZh": "战袍亮橙内衬摆",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        431.4,
+        428
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/soteria/parts/skirt_coat_back.png",
+      "bounds": {
+        "x": 221,
+        "y": 421,
+        "w": 410,
+        "h": 604
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Tactical Glove",
+      "nameZh": "右臂与战术手套",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        358,
+        250
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/soteria/parts/arm_R.png",
+      "bounds": {
+        "x": 212,
+        "y": 218,
+        "w": 188,
+        "h": 402
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Tactical Glove",
+      "nameZh": "左臂与战术手套",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        505,
+        250
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/soteria/parts/arm_L.png",
+      "bounds": {
+        "x": 463,
+        "y": 219,
+        "w": 188,
+        "h": 401
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Tactical Undersuit, Knee Guards & Boots",
+      "nameZh": "战术内搭、护膝与延伸颈",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        431.4,
+        490
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/soteria/parts/body_inner.png",
+      "bounds": {
+        "x": 302,
+        "y": 151,
+        "w": 235,
+        "h": 973
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Dynamic Chin Shadow",
+      "nameZh": "动态下颌颈影",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        431.4,
+        196
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/neck_shadow.png",
+      "bounds": {
+        "x": 413,
+        "y": 190,
+        "w": 38,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Flaring Tactical Coat Tails",
+      "nameZh": "暗黑橙边风衣下摆",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        431.4,
+        428
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/soteria/parts/skirt_pleated.png",
+      "bounds": {
+        "x": 221,
+        "y": 421,
+        "w": 410,
+        "h": 604
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "jacket_torso",
+      "name": "Tactical Coat Torso & Double Belts",
+      "nameZh": "红灯肩甲战术外套与双腰带",
+      "group": "body",
+      "zIndex": 7,
+      "pivot": [
+        431.4,
+        270
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/soteria/parts/jacket_torso.png",
+      "bounds": {
+        "x": 298,
+        "y": 196,
+        "w": 253,
+        "h": 253
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_R",
+      "name": "Right Ear",
+      "nameZh": "右耳",
+      "group": "head",
+      "zIndex": 8,
+      "pivot": [
+        391,
+        152
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/ear_R.png",
+      "bounds": {
+        "x": 382,
+        "y": 149,
+        "w": 18,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_L",
+      "name": "Left Ear",
+      "nameZh": "左耳",
+      "group": "head",
+      "zIndex": 9,
+      "pivot": [
+        472,
+        152
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/ear_L.png",
+      "bounds": {
+        "x": 464,
+        "y": 138,
+        "w": 20,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Earless Face Base",
+      "nameZh": "无耳干净脸底",
+      "group": "head",
+      "zIndex": 10,
+      "pivot": [
+        431.4,
+        150
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/soteria/parts/face_base.png",
+      "bounds": {
+        "x": 386,
+        "y": 79,
+        "w": 92,
+        "h": 119
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose Tip",
+      "nameZh": "鼻尖立体影",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        431.4,
+        156
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/soteria/parts/nose.png",
+      "bounds": {
+        "x": 425,
+        "y": 148,
+        "w": 12,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Stencil)",
+      "nameZh": "右眼白（蒙版）",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        410.5,
+        141.8
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 399,
+        "y": 136,
+        "w": 21,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Amber Iris",
+      "nameZh": "右琥珀金虹膜",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        410.5,
+        141.8
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/soteria/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 402,
+        "y": 135,
+        "w": 18,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_iris_glow",
+      "name": "Right Iris Gold Glow",
+      "nameZh": "右虹膜金光",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        410.5,
+        144.3
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_R_iris_glow.png",
+      "bounds": {
+        "x": 404,
+        "y": 141,
+        "w": 14,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "Right Sub Highlight",
+      "nameZh": "右眼副高光",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        413,
+        143.8
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 410,
+        "y": 141,
+        "w": 7,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Main Highlight",
+      "nameZh": "右眼主高光",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        408,
+        139.8
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 404,
+        "y": 136,
+        "w": 9,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Overlay",
+      "nameZh": "右金星眼叠层",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        410.5,
+        141.8
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 403,
+        "y": 135,
+        "w": 16,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lashes",
+      "nameZh": "右下睫毛",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        410.5,
+        147.3
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/soteria/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 398,
+        "y": 143,
+        "w": 26,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lashes",
+      "nameZh": "右上睫毛",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        410.5,
+        136.8
+      ],
+      "meshCols": 10,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 393,
+        "y": 129,
+        "w": 35,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Eyelid Crease",
+      "nameZh": "右双眼皮褶",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        410.5,
+        132.8
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/soteria/parts/eye_R_crease.png",
+      "bounds": {
+        "x": 404,
+        "y": 129,
+        "w": 23,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Smile Eye",
+      "nameZh": "右微笑闭眼",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        410.5,
+        141.8
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 393,
+        "y": 129,
+        "w": 35,
+        "h": 24
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Stencil)",
+      "nameZh": "左眼白（蒙版）",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        452.4,
+        142.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 443,
+        "y": 136,
+        "w": 22,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Amber Iris",
+      "nameZh": "左琥珀金虹膜",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        452.4,
+        142.2
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/soteria/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 444,
+        "y": 135,
+        "w": 17,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_iris_glow",
+      "name": "Left Iris Gold Glow",
+      "nameZh": "左虹膜金光",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        452.4,
+        144.7
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_L_iris_glow.png",
+      "bounds": {
+        "x": 446,
+        "y": 142,
+        "w": 14,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Sub Highlight",
+      "nameZh": "左眼副高光",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        454.9,
+        144.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 452,
+        "y": 141,
+        "w": 7,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Main Highlight",
+      "nameZh": "左眼主高光",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        449.9,
+        140.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 446,
+        "y": 137,
+        "w": 9,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Overlay",
+      "nameZh": "左金星眼叠层",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        452.4,
+        142.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 445,
+        "y": 135,
+        "w": 16,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lashes",
+      "nameZh": "左下睫毛",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        452.4,
+        147.7
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/soteria/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 453,
+        "y": 143,
+        "w": 11,
+        "h": 5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lashes",
+      "nameZh": "左上睫毛",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        452.4,
+        137.2
+      ],
+      "meshCols": 10,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 441,
+        "y": 130,
+        "w": 31,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Eyelid Crease",
+      "nameZh": "左双眼皮褶",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        452.4,
+        133.2
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/soteria/parts/eye_L_crease.png",
+      "bounds": {
+        "x": 437,
+        "y": 129,
+        "w": 35,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Smile Eye",
+      "nameZh": "左微笑闭眼",
+      "group": "face",
+      "zIndex": 31,
+      "pivot": [
+        452.4,
+        142.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 442,
+        "y": 133,
+        "w": 30,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        410.5,
+        128
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/soteria/parts/brow_R.png",
+      "bounds": {
+        "x": 400,
+        "y": 118,
+        "w": 27,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 33,
+      "pivot": [
+        452.5,
+        128
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/soteria/parts/brow_L.png",
+      "bounds": {
+        "x": 437,
+        "y": 118,
+        "w": 37,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Stencil)",
+      "nameZh": "口腔底色（蒙版）",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        431.4,
+        176
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/soteria/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 416,
+        "y": 165,
+        "w": 33,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Tongue",
+      "nameZh": "粉红舌头",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        431.4,
+        179
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 419,
+        "y": 173,
+        "w": 27,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "洁白上牙",
+      "group": "face",
+      "zIndex": 36,
+      "pivot": [
+        431.4,
+        172
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/soteria/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 423,
+        "y": 167,
+        "w": 20,
+        "h": 5
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lip Outline",
+      "nameZh": "张口唇线",
+      "group": "face",
+      "zIndex": 37,
+      "pivot": [
+        431.4,
+        176
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/soteria/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 417,
+        "y": 167,
+        "w": 31,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Pout / O Mouth",
+      "nameZh": "嘟嘴 O 型口",
+      "group": "face",
+      "zIndex": 38,
+      "pivot": [
+        431.4,
+        176
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/soteria/parts/mouth_pout.png",
+      "bounds": {
+        "x": 423,
+        "y": 167,
+        "w": 18,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Confident Smile",
+      "nameZh": "自信微笑闭口",
+      "group": "face",
+      "zIndex": 39,
+      "pivot": [
+        431.4,
+        176
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/soteria/parts/mouth_closed.png",
+      "bounds": {
+        "x": 418,
+        "y": 169,
+        "w": 29,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair & Orange Streak",
+      "nameZh": "右侧黑橙挑染鬓发",
+      "group": "hair",
+      "zIndex": 40,
+      "pivot": [
+        388,
+        118
+      ],
+      "meshCols": 10,
+      "meshRows": 12,
+      "src": "./characters/soteria/parts/hair_side_R.png",
+      "bounds": {
+        "x": 326,
+        "y": 109,
+        "w": 78,
+        "h": 95
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair Lock",
+      "nameZh": "左侧短发鬓角",
+      "group": "hair",
+      "zIndex": 41,
+      "pivot": [
+        476,
+        118
+      ],
+      "meshCols": 10,
+      "meshRows": 12,
+      "src": "./characters/soteria/parts/hair_side_L.png",
+      "bounds": {
+        "x": 461,
+        "y": 109,
+        "w": 52,
+        "h": 89
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs & Crown Bob",
+      "nameZh": "斜分刘海与冠发",
+      "group": "hair",
+      "zIndex": 42,
+      "pivot": [
+        431.4,
+        78
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/soteria/parts/hair_bangs.png",
+      "bounds": {
+        "x": 332,
+        "y": 53,
+        "w": 180,
+        "h": 153
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}
