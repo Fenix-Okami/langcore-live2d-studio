@@ -6,7 +6,10 @@
   "assetBase": "./characters/soteria",
   "rig": "rig.json",
   "avatar": {
-    "candidates": ["avatar.png", "parts/face_base.png"],
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
     "badgeStyle": "portrait"
   },
   "render": {
@@ -21,8 +24,8 @@
       "pupilX": 4.8,
       "pupilUpY": 2.4,
       "pupilDownY": 2.6,
-      "highlightMainX": 4.0,
-      "highlightMainY": 2.0,
+      "highlightMainX": 4,
+      "highlightMainY": 2,
       "highlightSubX": 3.5,
       "highlightSubY": 1.8
     }
@@ -64,5 +67,9 @@
       "featureHint": "블랙-오렌지 단발·오렌지 안감 롱코트·호박색 눈동자 물리 연동",
       "keywords": "소테리아 soteria ithaka 택티컬 코트 오렌지 단발 캐릭터 전환"
     }
+  },
+  "creator": {
+    "name": "Fenix-Okami",
+    "url": "https://github.com/Fenix-Okami"
   }
 }
