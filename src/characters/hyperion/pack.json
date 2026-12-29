@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "hyperion",
+  "order": 4,
+  "accent": "#D97706",
+  "assetBase": "./characters/hyperion",
+  "rig": "rig.json",
+  "creator": {
+    "name": "Fenix-Okami",
+    "url": "https://github.com/Fenix-Okami"
+  },
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.13,
+      "offsetY": 6.5
+    },
+    "eyeGaze": {
+      "irisX": 4.3,
+      "irisUpY": 2.1,
+      "irisDownY": 2.3,
+      "pupilX": 4.7,
+      "pupilUpY": 2.3,
+      "pupilDownY": 2.5,
+      "highlightMainX": 3.9,
+      "highlightMainY": 1.9,
+      "highlightSubX": 3.4,
+      "highlightSubY": 1.7
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "许珀里翁",
+      "studioTitle": "许珀里翁 Studio",
+      "tagline": "ITHAKA 03 · 45 件香槟金长风衣精模",
+      "featureHint": "香槟金波波头、金色通讯耳麦与香槟内衬长风衣随物理联动",
+      "keywords": "许珀里翁 换许珀里翁 hyperion ithaka 西装风衣 香槟金短发 耳麦 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "許珀里翁",
+      "studioTitle": "許珀里翁 Studio",
+      "tagline": "ITHAKA 03 · 45 件香檳金長風衣精模",
+      "featureHint": "香檳金波波頭、金色通訊耳麥與香檳內襯長風衣隨物理聯動",
+      "keywords": "許珀里翁 換許珀里翁 hyperion ithaka 西裝風衣 香檳金短髮 耳麥 換角色 switch character"
+    },
+    "en": {
+      "name": "Hyperion",
+      "studioTitle": "Hyperion Studio",
+      "tagline": "ITHAKA 03 · 45-Part Tailored Gold Coat Rig",
+      "featureHint": "Ash-blonde bob, futuristic gold earpiece & champagne-lined coat",
+      "keywords": "hyperion ithaka tailored coat gold earpiece blonde bob amber eyes switch character"
+    },
+    "ja": {
+      "name": "ヒュペリオン",
+      "studioTitle": "ヒュペリオン Studio",
+      "tagline": "ITHAKA 03 · 45パーツ テーラードコート",
+      "featureHint": "アッシュブロンドボブ・ゴールドイヤーピース・ロングコートが物理連動",
+      "keywords": "ヒュペリオン hyperion ithaka テーラード コート 金髪ボブ キャラ切替"
+    },
+    "ko": {
+      "name": "히페리온",
+      "studioTitle": "히페리온 Studio",
+      "tagline": "ITHAKA 03 · 45파츠 테일러드 코트 리그",
+      "featureHint": "애쉬 블론드 단발·골드 이어피스·샴페인 안감 롱코트 물리 연동",
+      "keywords": "히페리온 hyperion ithaka 테일러드 코트 골드 이어피스 캐릭터 전환"
+    }
+  }
+}
