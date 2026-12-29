@@ -6,7 +6,10 @@
   "assetBase": "./characters/eris",
   "rig": "rig.json",
   "avatar": {
-    "candidates": ["avatar.png", "parts/face_base.png"],
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
     "badgeStyle": "portrait"
   },
   "render": {
@@ -18,7 +21,7 @@
       "irisX": 4.5,
       "irisUpY": 2.2,
       "irisDownY": 2.4,
-      "pupilX": 5.0,
+      "pupilX": 5,
       "pupilUpY": 2.5,
       "pupilDownY": 2.6,
       "highlightMainX": 4.2,
@@ -64,5 +67,9 @@
       "featureHint": "네이비-시안 웨이브 헤어·화이트 롱코트·골드 이어링 물리 연동",
       "keywords": "에리스 eris ithaka 택티컬 코트 시안 헤어 캐릭터 전환"
     }
+  },
+  "creator": {
+    "name": "Fenix-Okami",
+    "url": "https://github.com/Fenix-Okami"
   }
 }
